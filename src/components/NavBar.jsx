@@ -14,7 +14,7 @@ const NavBar = () => {
   }
 
   return (
-    <nav className='bg-slate-900 py-5 px-16 flex justify-between items-center'>
+    <nav className='bg-slate-900 py-5 px-5 md:px-16 flex justify-between items-center'>
       
       <div>
         <h1 className='text-white text-xl cursor-pointer font-bold'>
